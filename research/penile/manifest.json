@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "disease": "Penile Cancer (Penile Squamous Cell Carcinoma / Penile Neoplasm)",
+  "snapshotDate": "2026-11-25",
+  "retrievedAt": "2026-11-25T03:57:47.259Z",
+  "source": "clinicaltrials_gov",
+  "activeStatuses": [
+    "RECRUITING",
+    "NOT_YET_RECRUITING",
+    "ACTIVE_NOT_RECRUITING",
+    "ENROLLING_BY_INVITATION"
+  ],
+  "queries": [
+    "Penile Cancer",
+    "Penile Squamous Cell Carcinoma",
+    "Penile Neoplasm"
+  ],
+  "rawUniqueCount": 52,
+  "excludedCount": 9,
+  "recordCount": 43,
+  "dbCount": 43,
+  "sourceStatusRows": 3,
+  "chinaSiteCount": 10,
+  "files": {
+    "trials.jsonl": {
+      "sha256": "55044e480d5df60a7cad53ae8c89cd9cf32b0702172cb31d1868b77a228735ed",
+      "bytes": 326012
+    },
+    "trials.sqlite": {
+      "sha256": "82b326c1c4182713e040e04c15bf7e8d9521a1adc37ff4817f03299ef60becc2",
+      "bytes": 352256
+    },
+    "SUMMARY.md": {
+      "sha256": "3cbc57457ba53e8a22264c8658d4a9c8af544bd031c5fcac416f7bd4acd6bd98",
+      "bytes": 4684
+    }
+  }
+}
