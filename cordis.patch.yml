@@ -1,0 +1,5 @@
+- insert:
+    - id: penile-main
+      name: "@xyb-community/penile-cancer-workbench"
+      config:
+        root: !!js dshHomePath('penile')

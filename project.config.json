@@ -1,0 +1,19 @@
+{
+  "packageName": "@xyb-community/penile-cancer-workbench",
+  "title": "小茎宝 PeniPal · 阴茎癌工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/penile-cancer-workbench",
+  "description": "面向阴茎癌（Penile Cancer · 小茎宝 PeniPal · NCCN #38）患者与照护者的本机优先工作台：HPV/p16分型与腹股沟淋巴结评估、SCC-Ag/淋巴结短径/下肢周径差/最大尿流率/eGFR/ANC/血红蛋白/排尿疼痛自评 4 组 8 项指标与一图秀、保器官手术/DSLNB/新辅助TIP化疗/腹股沟盆腔淋巴结清扫与淋巴水肿随访",
+  "slug": "penile-cancer-workbench",
+  "layoutMode": "business-first",
+  "businessWidth": 0.65,
+  "targetUsers": "阴茎癌（早期保器官术后、腹股沟淋巴结转移新辅助/清扫术后、局部晚期放免联合）患者本人与授权家属照护者",
+  "scenario": "患者整理病理分期（pT/pN/HPV16/p16）、腹股沟淋巴结超声/CT短径、下肢水肿周径差、尿流率与创面排尿自评，检索临床试验并准备复诊问题",
+  "coreFlow": [
+    "选择本地资料目录并登记病理分型（HPV/p16）、腹股沟淋巴结影像、SCC-Ag与肾功能/血象报告",
+    "核对指标与医生确认分期（AJCC/NCCN原话），形成多指标归一化一图秀",
+    "录入并回顾保器官切除、DSLNB前哨活检、新辅助TIP化疗、腹股沟清扫与放免治疗事件",
+    "检索阴茎癌临床试验（三要素+评分方块，排除健康人群/预防性疫苗）",
+    "准备复诊问题清单并严格隔离私密感受记录"
+  ],
+  "completion": "完整 9 大一级菜单与 26 条叶子路由、CSS 类覆盖率门禁与前端语法门禁通过、视觉截图对齐基线、三套浏览器探针通过并装入 DSH Desktop"
+}
